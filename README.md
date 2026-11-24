@@ -3,7 +3,7 @@
 
 <br/>
 
-- 🎓 B.Sc. IT graduated student at **Sankalchand Patel College of Engineering, Visnagar**
+- 🎓 IT graduated student at **Sankalchand Patel College of Engineering, Visnagar**
 - 💼 Currently doing a **MERN stack devlopment Internship at Linux world**
 - 🔭 Working on **FlipHire** — a job & internship platform for freshers
 - 🌱 Learning **Cybersecurity, Ethical Hacking & Advanced MERN**
