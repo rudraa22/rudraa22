@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Kanodiya Rudra</h1>
+<h1 align="center">Hi 👋, I'm Kanodiya RudrA</h1>
 <h3 align="center">Business analyst | MERN Stack Developer | B.Sc. IT Student</h3>
 
 <br/>
